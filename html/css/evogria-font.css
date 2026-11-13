@@ -1,0 +1,55 @@
+@font-face {
+    font-family: 'Evogria';
+    src: url('../fonts/Evogria.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Evogria';
+    src: url('../fonts/Evogria_italic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Evogria Italic';
+    src: url('../fonts/Evogria_italic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    --font-primary: 'Evogria Italic', 'Evogria', sans-serif;
+    --font-weight: 700;
+    --font-style: italic;
+}
+
+*,
+html,
+body,
+button,
+input,
+select,
+textarea,
+label,
+span,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+div {
+    font-family: var(--font-primary) !important;
+    font-weight: var(--font-weight) !important;
+    font-style: var(--font-style) !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}

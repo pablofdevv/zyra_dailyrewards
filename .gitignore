@@ -1,0 +1,17 @@
+# Sistema operativo y editor
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Secretos y configuracion local
+.env
+.env.*
+
+# Artefactos y temporales
+*.log
+*.zip
+*.bak
+node_modules/
+
+# Datos generados en runtime
+server/used_codes.json
